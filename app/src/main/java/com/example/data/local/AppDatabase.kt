@@ -6,12 +6,27 @@ import androidx.room.Room
 import androidx.room.RoomDatabase
 
 @Database(
-    entities = [HarnessAuditLog::class, HarnessRule::class],
-    version = 1,
+    entities = [
+        HarnessAuditLog::class,
+        HarnessRule::class,
+        TradingSignalEntity::class,
+        JevDecisionLogEntity::class,
+        ApiBindingEntity::class,
+        TradeJournalEntity::class,
+        UserProfileEntity::class,
+        TradeHistoryEntity::class
+    ],
+    version = 4,
     exportSchema = false
 )
 abstract class AppDatabase : RoomDatabase() {
     abstract fun harnessDao(): HarnessDao
+    abstract fun tradingSignalDao(): TradingSignalDao
+    abstract fun jevDecisionLogDao(): JevDecisionLogDao
+    abstract fun apiBindingDao(): ApiBindingDao
+    abstract fun tradeJournalDao(): TradeJournalDao
+    abstract fun userProfileDao(): UserProfileDao
+    abstract fun tradeHistoryDao(): TradeHistoryDao
 
     companion object {
         @Volatile

@@ -13,6 +13,9 @@ val JevCyanVariant = Color(0xFF00B4D8)
 val JevGoldAccent = Color(0xFFFFB703)
 val JevEmeraldSuccess = Color(0xFF10B981)
 val JevCoralDanger = Color(0xFFFF4D4D)
+val JevCrimsonRisk = Color(0xFFEF4444)
+val JevGreenPositive = JevEmeraldSuccess
+val JevRedNegative = JevCrimsonRisk
 val JevPurpleAccent = Color(0xFF8B5CF6)
 val JevBlueMuted = Color(0xFF64748B)
 
